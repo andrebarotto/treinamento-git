@@ -1,0 +1,153 @@
+/* =====================================================================
+   Temas de cor do "Git na Prática".
+   Cada tema é um bloco html[data-theme="..."] que redefine as variáveis.
+   O tema "violeta" (o original) também vale como padrão (:root).
+   Para criar um tema novo: copie um bloco, troque o nome e as cores, e
+   adicione-o à lista THEMES em js/app.js (nome + 2 cores da bolinha).
+   ===================================================================== */
+
+/* ---------- Violeta: o escuro original (violeta + ciano) ---------- */
+:root, html[data-theme="violeta"] {
+  color-scheme: dark;
+  --bg: #0a0f1e; --bg2: #0f162b; --panel: #121b33; --panel2: #172241;
+  --line: #22305a; --line2: #3a4a85;
+  --text: #e7ebf5; --text2: #cfd6ea; --muted: #8d98b5;
+  --accent: #8b5cf6; --accent-deep: #6d4ce0; --accent2: #22d3ee; --accent-soft: #c4b5fd; --on-accent: #fff;
+  --ok: #34d399; --on-ok: #052e1f; --warn: #fbbf24; --err: #f87171;
+  --surface: #1b2647; --code-text: #c7d2fe;
+  --btn-bg: #16203f; --btn-border: #2c3a6b; --btn-hover: #22305e; --hover: #141e3b;
+  --body-bg: radial-gradient(1200px 600px at 10% -10%, #1d1846 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #0c2b3d 0%, transparent 55%), #0a0f1e;
+  --topbar-bg: rgba(10, 15, 30, .7); --lab-bg: rgba(8, 12, 26, .55);
+  --cmd-bg: #0b1226; --cmd-text: #e7ebf5; --track: #1a2446; --seg-bg: #131c38;
+  --gh: #e6edf3; --gh-ink: #0d1117;
+  --node-hole: #0f172a; --head-ring: #fff; --msg: #cdd5ec; --msg-head: #fff; --sha: #7f8bb0; --pill-on: #0a0f1e;
+  --cloud-border: #20456a; --nar-border: #2d3a6e; --card-bg: #0f1730; --toast-bg: #182448;
+  --shadow: 0 12px 40px rgba(0, 0, 0, .45); --scroll: #243058; --ghost-c: #94a3b8; --sha-n: #fcd34d;
+  --stash: #f472b6; --stash-text: #f9a8d4;
+  /* terminal */
+  --term-bg: #05080f; --term-border: #1c2747; --term-sep: #121a33; --term-shadow: inset 0 1px 0 rgba(255, 255, 255, .03);
+  --term-text: #e7ebf5; --term-input: #fff; --term-caret: #22d3ee; --term-dim: #6b7699; --term-ph: #3a4670;
+  --term-ok: #34d399; --term-err: #f87171; --term-warn: #fbbf24; --term-commit: #fcd34d;
+  --term-user: #34d399; --term-path: #60a5fa; --term-branch: #f472b6;
+  /* uma cor por branch */
+  --b-main: #34d399; --b-none: #94a3b8; --b-tag: #fbbf24;
+  --b0: #60a5fa; --b1: #f472b6; --b2: #fbbf24; --b3: #a78bfa; --b4: #2dd4bf; --b5: #fb923c; --b6: #f87171; --b7: #a3e635;
+}
+
+/* ---------- Clean: branco e cinza, estilo Google; terminal preto com amarelo ---------- */
+html[data-theme="clean"] {
+  color-scheme: light;
+  --bg: #ffffff; --bg2: #f8f9fa; --panel: #ffffff; --panel2: #f1f3f4;
+  --line: #dadce0; --line2: #bdc1c6;
+  --text: #202124; --text2: #3c4043; --muted: #5f6368;
+  --accent: #1a73e8; --accent-deep: #1765cc; --accent2: #1a73e8; --accent-soft: #1967d2; --on-accent: #fff;
+  --ok: #188038; --on-ok: #fff; --warn: #b06000; --err: #d93025;
+  --surface: #f1f3f4; --code-text: #174ea6;
+  --btn-bg: #fff; --btn-border: #dadce0; --btn-hover: #f1f3f4; --hover: #f1f3f4;
+  --body-bg: #ffffff;
+  --topbar-bg: rgba(255, 255, 255, .92); --lab-bg: #f8f9fa;
+  --cmd-bg: #f8f9fa; --cmd-text: #202124; --track: #e8eaed; --seg-bg: #f1f3f4;
+  --gh: #24292f; --gh-ink: #fff;
+  --node-hole: #fff; --head-ring: #202124; --msg: #3c4043; --msg-head: #202124; --sha: #80868b; --pill-on: #fff;
+  --cloud-border: #c6dafc; --nar-border: #dadce0; --card-bg: #fff; --toast-bg: #fff;
+  --shadow: 0 6px 24px rgba(60, 64, 67, .22); --scroll: #c4c7c5; --ghost-c: #80868b; --sha-n: #b06000;
+  --stash: #d01884; --stash-text: #a50e6e;
+  --term-bg: #0c0c0c; --term-border: #0c0c0c; --term-sep: #262626; --term-shadow: 0 6px 20px rgba(0, 0, 0, .22);
+  --term-text: #e8e8e8; --term-input: #fff; --term-caret: #ffd400; --term-dim: #8a8a8a; --term-ph: #555;
+  --term-ok: #5fd068; --term-err: #ff6b6b; --term-warn: #ffd400; --term-commit: #ffd400;
+  --term-user: #ffd400; --term-path: #fff; --term-branch: #ffd400;
+  --b-main: #188038; --b-none: #80868b; --b-tag: #e37400;
+  --b0: #1a73e8; --b1: #d01884; --b2: #e37400; --b3: #9334e6; --b4: #129eaf; --b5: #a0522d; --b6: #d93025; --b7: #689f38;
+}
+/* no Clean o laboratório ganha destaque: terminal maior, como uma janela de verdade */
+html[data-theme="clean"] .terminal { height: 32%; }
+html[data-theme="clean"] .narrator { background: #fff; }
+
+/* ---------- Menta: verde claro e calmo; terminal verde-escuro ---------- */
+html[data-theme="menta"] {
+  color-scheme: light;
+  --bg: #f2faf5; --bg2: #e9f6ee; --panel: #ffffff; --panel2: #e3f3e9;
+  --line: #cde6d6; --line2: #9fd0b2;
+  --text: #143327; --text2: #29473b; --muted: #5f7f70;
+  --accent: #14a06b; --accent-deep: #0e8a5b; --accent2: #0d9488; --accent-soft: #0f7a52; --on-accent: #fff;
+  --ok: #16a34a; --on-ok: #fff; --warn: #b7791f; --err: #dc2626;
+  --surface: #e3f3e9; --code-text: #0f6b48;
+  --btn-bg: #fff; --btn-border: #cde6d6; --btn-hover: #e3f3e9; --hover: #e3f3e9;
+  --body-bg: radial-gradient(1200px 600px at 10% -10%, #d3f4e0 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #d3f0ec 0%, transparent 55%), #f2faf5;
+  --topbar-bg: rgba(242, 250, 245, .85); --lab-bg: rgba(233, 246, 238, .8);
+  --cmd-bg: #f6fcf8; --cmd-text: #143327; --track: #d5ebdd; --seg-bg: #e3f3e9;
+  --gh: #24292f; --gh-ink: #fff;
+  --node-hole: #fff; --head-ring: #143327; --msg: #29473b; --msg-head: #143327; --sha: #6b8a7c; --pill-on: #fff;
+  --cloud-border: #a7dccb; --nar-border: #b9dfc8; --card-bg: #fff; --toast-bg: #fff;
+  --shadow: 0 8px 28px rgba(20, 51, 39, .18); --scroll: #b9dcc6; --ghost-c: #6b8a7c; --sha-n: #a16207;
+  --stash: #db2777; --stash-text: #be185d;
+  --term-bg: #0d1f18; --term-border: #0d1f18; --term-sep: #1a3329; --term-shadow: 0 6px 20px rgba(13, 31, 24, .25);
+  --term-text: #d8f3e4; --term-input: #fff; --term-caret: #6ee7b7; --term-dim: #6f9584; --term-ph: #3d5c4e;
+  --term-ok: #6ee7b7; --term-err: #fca5a5; --term-warn: #fde68a; --term-commit: #fde047;
+  --term-user: #6ee7b7; --term-path: #a5f3fc; --term-branch: #f9a8d4;
+  --b-main: #059669; --b-none: #6b8a7c; --b-tag: #d97706;
+  --b0: #2563eb; --b1: #db2777; --b2: #d97706; --b3: #7c3aed; --b4: #0891b2; --b5: #ea580c; --b6: #dc2626; --b7: #65a30d;
+}
+
+/* ---------- Grafite: o mais escuro (preto) com âmbar e azul-céu ---------- */
+html[data-theme="grafite"] {
+  color-scheme: dark;
+  --bg: #050506; --bg2: #0b0b0d; --panel: #111113; --panel2: #18181b;
+  --line: #232327; --line2: #3f3f46;
+  --text: #f4f4f5; --text2: #d4d4d8; --muted: #8b8b94;
+  --accent: #f59e0b; --accent-deep: #d97706; --accent2: #38bdf8; --accent-soft: #fcd34d; --on-accent: #0a0a0a;
+  --ok: #4ade80; --on-ok: #052e16; --warn: #facc15; --err: #f87171;
+  --surface: #1c1c20; --code-text: #fcd34d;
+  --btn-bg: #141416; --btn-border: #2e2e33; --btn-hover: #1f1f23; --hover: #141416;
+  --body-bg: radial-gradient(1000px 500px at 0% -10%, rgba(245, 158, 11, .07), transparent 60%), #050506;
+  --topbar-bg: rgba(5, 5, 6, .85); --lab-bg: #08080a;
+  --cmd-bg: #0a0a0c; --cmd-text: #f4f4f5; --track: #1f1f23; --seg-bg: #111113;
+  --gh: #e6edf3; --gh-ink: #0d1117;
+  --node-hole: #050506; --head-ring: #fff; --msg: #d4d4d8; --msg-head: #fff; --sha: #71717a; --pill-on: #0a0a0a;
+  --cloud-border: #1e3a4c; --nar-border: #2e2e33; --card-bg: #0d0d0f; --toast-bg: #18181b;
+  --shadow: 0 12px 40px rgba(0, 0, 0, .7); --scroll: #2e2e33; --ghost-c: #8b8b94; --sha-n: #fcd34d;
+  --stash: #f472b6; --stash-text: #f9a8d4;
+  --term-bg: #000; --term-border: #232327; --term-sep: #18181b; --term-shadow: none;
+  --term-text: #e4e4e7; --term-input: #fff; --term-caret: #f59e0b; --term-dim: #71717a; --term-ph: #3f3f46;
+  --term-ok: #4ade80; --term-err: #f87171; --term-warn: #facc15; --term-commit: #fbbf24;
+  --term-user: #f59e0b; --term-path: #38bdf8; --term-branch: #f472b6;
+  --b-main: #4ade80; --b-none: #8b8b94; --b-tag: #fbbf24;
+  --b0: #38bdf8; --b1: #f472b6; --b2: #fbbf24; --b3: #c084fc; --b4: #2dd4bf; --b5: #fb923c; --b6: #f87171; --b7: #a3e635;
+}
+
+/* ---------- Areia: clarinho e quente (creme, coral e verde-água) ---------- */
+html[data-theme="areia"] {
+  color-scheme: light;
+  --bg: #fbf7f1; --bg2: #f5efe6; --panel: #fffdf9; --panel2: #f3ebdf;
+  --line: #e8ddcc; --line2: #d4c2a8;
+  --text: #3a2e26; --text2: #4f4036; --muted: #8a7868;
+  --accent: #e07a5f; --accent-deep: #c9654b; --accent2: #3d8a85; --accent-soft: #b4553c; --on-accent: #fff;
+  --ok: #4c9a5f; --on-ok: #fff; --warn: #b7791f; --err: #c94c4c;
+  --surface: #f3ebdf; --code-text: #a4492f;
+  --btn-bg: #fffdf9; --btn-border: #e8ddcc; --btn-hover: #f3ebdf; --hover: #f3ebdf;
+  --body-bg: radial-gradient(1200px 600px at 10% -10%, #fbe4d8 0%, transparent 60%), radial-gradient(900px 500px at 110% 10%, #e0efec 0%, transparent 55%), #fbf7f1;
+  --topbar-bg: rgba(251, 247, 241, .88); --lab-bg: rgba(246, 240, 231, .85);
+  --cmd-bg: #fbf6ef; --cmd-text: #3a2e26; --track: #ece2d3; --seg-bg: #f3ebdf;
+  --gh: #24292f; --gh-ink: #fff;
+  --node-hole: #fffdf9; --head-ring: #3a2e26; --msg: #4f4036; --msg-head: #3a2e26; --sha: #9a8877; --pill-on: #fff;
+  --cloud-border: #bcd9d4; --nar-border: #e8ddcc; --card-bg: #fffdf9; --toast-bg: #fffdf9;
+  --shadow: 0 8px 28px rgba(58, 46, 38, .16); --scroll: #dccdb6; --ghost-c: #9a8877; --sha-n: #a16207;
+  --stash: #c2417a; --stash-text: #a3305f;
+  --term-bg: #2a221d; --term-border: #2a221d; --term-sep: #3a2f28; --term-shadow: 0 6px 20px rgba(42, 34, 29, .22);
+  --term-text: #f3e9dc; --term-input: #fffaf2; --term-caret: #f4a261; --term-dim: #9c8a78; --term-ph: #5a4a3f;
+  --term-ok: #9bd3a4; --term-err: #f4a3a3; --term-warn: #f6cf7a; --term-commit: #f6c25b;
+  --term-user: #f4a261; --term-path: #8ecae6; --term-branch: #f5a3c7;
+  --b-main: #4c9a5f; --b-none: #9a8877; --b-tag: #c88a12;
+  --b0: #3b7dd8; --b1: #c2417a; --b2: #c88a12; --b3: #7d5bc6; --b4: #2a9d8f; --b5: #e07a5f; --b6: #c94c4c; --b7: #6a994e;
+}
+
+/* ---------- seletor de tema (topo) ---------- */
+.themes { display: flex; align-items: center; gap: 7px; }
+.themes-label { color: var(--muted); font-size: 13px; }
+.theme-btn { width: 22px; height: 22px; padding: 0; border-radius: 50%; border: 2px solid var(--line2); background: var(--sw); transition: transform .15s, box-shadow .15s; }
+.theme-btn:hover { transform: scale(1.15); }
+.theme-btn.on { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent); }
+.theme-btn:focus-visible { outline: 2px solid var(--accent2); outline-offset: 3px; }
+/* troca suave de cores ao mudar de tema */
+html.theme-anim, html.theme-anim * { transition: background-color .35s, border-color .35s, color .35s !important; }
+@media (max-width: 980px) { .themes-label { display: none; } }

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git na Prática — aprenda Git vendo o que acontece</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+  <link rel="stylesheet" href="css/themes.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script>/* aplica o tema salvo antes de desenhar a página (evita piscar) */
+    try { var t = JSON.parse(localStorage.getItem('gitcurso.v1') || '{}').theme; if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">⎇</span> Git <b>na Prática</b></div>
+    <div class="progress-wrap" title="Exercícios concluídos">
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <span id="progressText">0/0</span>
+    </div>
+    <div class="themes" id="themes" role="group" aria-label="Tema de cores"><span class="themes-label">🎨 Tema</span></div>
+    <div class="provider" role="tablist" aria-label="Plataforma">
+      <button data-provider="github" class="prov-btn">GitHub</button>
+      <button data-provider="gitlab" class="prov-btn">GitLab</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar"></nav>
+
+    <main class="lesson" id="lesson"></main>
+
+    <section class="lab" aria-label="Laboratório">
+      <div class="lab-toolbar">
+        <span class="lab-title">🧪 Laboratório</span>
+        <div class="scenarios" id="scenarios"></div>
+        <button class="tbtn" id="btnUndo" title="Desfazer o último comando">↶ Desfazer</button>
+        <button class="tbtn" id="btnReset" title="Apagar tudo e começar do zero">⟲ Zerar</button>
+      </div>
+
+      <div class="areas" id="areas"></div>
+
+      <div class="graphs">
+        <div class="panel local">
+          <div class="panel-head"><span>💻 Seu computador <small id="localDir"></small></span><span class="legend"><i class="lg-head"></i>HEAD <i class="lg-merge"></i>merge <button class="ghost-btn" id="btnGhosts" title="Mostrar commits órfãos: commits sem branch que só o reflog ainda lembra">👻 órfãos <span class="n">0</span></button></span></div>
+          <div class="graph-host" id="graphLocal"></div>
+        </div>
+        <div class="panel cloud" id="cloudPanel">
+          <div class="panel-head"><span>☁ Nuvem <small id="remoteUrl"></small></span><button class="tbtn small" id="btnColleague" title="Simula outra pessoa enviando um commit para a main da nuvem">👥 Colega</button></div>
+          <div class="cloud-body">
+            <div class="graph-host" id="graphRemote"></div>
+            <div class="prs" id="prs"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="narrator" id="narrator" aria-live="polite">
+        <div class="nar-title">🗣️ O que aconteceu</div>
+        <div class="nar-body"><div class="dim">Digite um comando e eu explico aqui, em português, o que mudou no repositório.</div></div>
+      </div>
+
+      <div class="terminal" id="terminal">
+        <div class="term-out" id="termOut"></div>
+        <div class="term-line">
+          <span class="prompt" id="prompt"></span>
+          <input id="termIn" autocomplete="off" spellcheck="false" aria-label="Terminal" placeholder="digite um comando… (help)">
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/git.js"></script>
+  <script src="js/graph.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
